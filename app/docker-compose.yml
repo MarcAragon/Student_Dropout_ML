@@ -1,0 +1,17 @@
+name: observatorio-permanencia
+
+services:
+  observatorio:
+    build: .
+    image: observatorio-permanencia:latest
+    ports:
+      - "${PORT:-8501}:8501"
+    environment:
+      DESERCION_ADMIN_USER: ${DESERCION_ADMIN_USER:-admin}
+      DESERCION_ADMIN_PASSWORD: ${DESERCION_ADMIN_PASSWORD:-admin}
+    volumes:
+      - observatorio_data:/app/storage
+    restart: unless-stopped
+
+volumes:
+  observatorio_data:

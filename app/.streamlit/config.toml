@@ -1,0 +1,32 @@
+[theme]
+base = "light"
+primaryColor = "#1D4E89"
+backgroundColor = "#F7F9F8"
+secondaryBackgroundColor = "#EDF1F0"
+textColor = "#102A3A"
+linkColor = "#1D4E89"
+borderColor = "#D4DEDB"
+baseRadius = "6px"
+buttonRadius = "6px"
+font = "Public Sans:https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap"
+headingFontSizes = ["40px", "30px", "23px", "19px", "16px", "14px"]
+headingFontWeights = [500, 500, 500, 600, 600, 600]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 600
+linkUnderline = false
+chartCategoricalColors = ["#1D4E89", "#3F6B57", "#C4533D", "#9A721F", "#5E7370", "#6E7FA1", "#8A9B96"]
+chartSequentialColors = ["#F3F7F9", "#DCE8EF", "#C2D8E4", "#9FC1D6", "#79A8C5", "#568EB3", "#3575A1", "#1D4E89", "#153E6D", "#0D2C4E"]
+chartDivergingColors = ["#8C2F22", "#B4432F", "#C4533D", "#D97A5F", "#ECC0B3", "#C9DDD3", "#9DC3B1", "#6F9E88", "#4A7B63", "#2F5743"]
+dataframeHeaderBackgroundColor = "#102A3A"
+dataframeHeaderTextColor = "#FFFFFF"
+dataframeBorderColor = "#D4DEDB"
+paddingTop = "0.65rem"
+paddingBottom = "2rem"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
